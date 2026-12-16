@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Assistente de voz técnico em Python">
+  <rect width="1200" height="300" rx="16" fill="#111111"/>
+  <rect x="64" y="84" width="8" height="132" rx="4" fill="#F26A1B"/>
+  <text x="104" y="156" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="59" font-weight="700" fill="#FFFFFF">Assistente de Voz</text>
+  <text x="106" y="204" font-family="Consolas,Menlo,monospace" font-size="22" fill="#B8B8B8">Whisper · PyTorch · linha de comando</text>
+  <rect x="824" y="138.0" width="10" height="24" rx="5" fill="#FFFFFF"/>
+  <rect x="844" y="124.0" width="10" height="52" rx="5" fill="#F26A1B"/>
+  <rect x="864" y="106.0" width="10" height="88" rx="5" fill="#F26A1B"/>
+  <rect x="884" y="85.0" width="10" height="130" rx="5" fill="#FFFFFF"/>
+  <rect x="904" y="115.0" width="10" height="70" rx="5" fill="#F26A1B"/>
+  <rect x="924" y="70.0" width="10" height="160" rx="5" fill="#F26A1B"/>
+  <rect x="944" y="52.0" width="10" height="196" rx="5" fill="#FFFFFF"/>
+  <rect x="964" y="90.0" width="10" height="120" rx="5" fill="#F26A1B"/>
+  <rect x="984" y="62.0" width="10" height="176" rx="5" fill="#F26A1B"/>
+  <rect x="1004" y="102.0" width="10" height="96" rx="5" fill="#FFFFFF"/>
+  <rect x="1024" y="80.0" width="10" height="140" rx="5" fill="#F26A1B"/>
+  <rect x="1044" y="120.0" width="10" height="60" rx="5" fill="#F26A1B"/>
+  <rect x="1064" y="98.0" width="10" height="104" rx="5" fill="#FFFFFF"/>
+  <rect x="1084" y="128.0" width="10" height="44" rx="5" fill="#F26A1B"/>
+  <rect x="1104" y="114.0" width="10" height="72" rx="5" fill="#F26A1B"/>
+  <rect x="1124" y="136.0" width="10" height="28" rx="5" fill="#FFFFFF"/>
+</svg>
